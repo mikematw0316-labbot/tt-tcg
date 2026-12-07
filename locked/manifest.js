@@ -1,0 +1,1 @@
+window.REPORT_ENVELOPE={"format":"tt-tcg-report-v1","algorithm":"AES-GCM","keyLength":256,"kdf":"PBKDF2","hash":"SHA-256","iterations":600000,"salt":"/qawZWhDeZsSePsJIpMb3g==","iv":"bAkXLX+xMkisRoHb","aad":"tt-tcg-static-report:v1","compression":"gzip","chunks":9};window.REPORT_CIPHERTEXT=[];

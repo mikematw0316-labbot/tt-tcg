@@ -1,0 +1,13 @@
+GitHub Pages 上傳方式
+
+1. 將這個資料夾內的全部檔案與 locked 資料夾上傳至 GitHub 儲存庫根目錄。
+2. 不要上傳 ZIP 本身作為網頁；請先解壓再上傳其中內容。
+3. 在 GitHub 的 Settings → Pages，選 Deploy from a branch，選存放檔案的分支（通常 main）及 /(root)，再儲存。
+4. 使用 GitHub Pages 提供的 HTTPS 網址開啟，輸入另行提供的密碼。
+
+這個版本包含密文及密碼入口，未包含可編輯原始碼、明文簡報資料或明文截圖。
+公開儲存庫仍可能遭離線猜測密碼；有密碼的閱覽者可保存已解鎖內容。
+重新整理或按「鎖定」會再次要求密碼，瀏覽器不保存密碼。
+未經授權不要把工作區的 sources、原始系統盤點或其他研究資料一併上傳。
+
+官方說明：https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site

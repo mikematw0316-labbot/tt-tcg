@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#FBF3E8">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>访问简报｜TT × 天成</title>
+  <link rel="stylesheet" href="lock.css">
+</head>
+<body>
+  <main id="lock-screen">
+    <section class="access-card" aria-labelledby="access-title">
+      <div class="brand" aria-label="TT 与天成">
+        <span class="brand-tt">TT</span>
+        <span class="brand-cross" aria-hidden="true">×</span>
+        <span class="brand-tcg">天成</span>
+      </div>
+
+      <div class="lock-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none">
+          <rect x="11" y="21" width="26" height="21" rx="5"/>
+          <path d="M16 21v-7a8 8 0 0 1 16 0v7"/>
+          <circle cx="24" cy="30" r="2"/>
+          <path d="M24 32v4"/>
+        </svg>
+      </div>
+
+      <header class="access-heading">
+        <p class="access-eyebrow">访问验证</p>
+        <h1 id="access-title">TT × 天成</h1>
+        <p class="access-subtitle">系统比较与优化建议</p>
+      </header>
+
+      <form id="unlock-form" action="#" aria-busy="false">
+        <label for="access-password">访问密码</label>
+        <div class="password-field">
+          <input id="access-password" type="password" required disabled autocomplete="current-password" placeholder="输入访问密码" aria-describedby="unlock-status" aria-invalid="false" spellcheck="false" autocapitalize="off">
+          <button id="toggle-password" type="button" aria-label="显示密码" aria-pressed="false" title="显示密码">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none">
+              <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/>
+              <circle cx="12" cy="12" r="3"/>
+              <path class="eye-slash" d="m4 4 16 16"/>
+            </svg>
+          </button>
+        </div>
+        <p id="unlock-status" role="status" aria-live="polite" aria-atomic="true">正在准备访问验证…</p>
+        <button id="unlock-button" type="submit" disabled><span>进入简报</span><i class="button-spinner" aria-hidden="true"></i></button>
+      </form>
+
+      <noscript><p class="noscript-message">请启用浏览器的 JavaScript，才能输入密码并开启简报。</p></noscript>
+    </section>
+    <p class="access-footer">TT × 天成 · 系统分析简报</p>
+  </main>
+  <script src="locked/manifest.js" defer></script>
+  <script src="locked/part-000.js" defer></script>
+  <script src="locked/part-001.js" defer></script>
+  <script src="locked/part-002.js" defer></script>
+  <script src="locked/part-003.js" defer></script>
+  <script src="locked/part-004.js" defer></script>
+  <script src="locked/part-005.js" defer></script>
+  <script src="locked/part-006.js" defer></script>
+  <script src="locked/part-007.js" defer></script>
+  <script src="locked/part-008.js" defer></script>
+  <script src="unlock.js" defer></script>
+</body>
+</html>
